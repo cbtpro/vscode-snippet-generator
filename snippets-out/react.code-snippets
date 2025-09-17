@@ -1,0 +1,14 @@
+{
+  "react": {
+    "prefix": "react",
+    "body": [
+      "import React from 'react';",
+      "",
+      "export const MyComponent: React.FC = () => {",
+      "  return <div>Hello, React!</div>;",
+      "};"
+    ],
+    "description": "Snippet from react",
+    "scope": "typescriptreact,typescript"
+  }
+}
